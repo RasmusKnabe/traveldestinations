@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dist/list.js" defer type="module"></script>
+</head>
+<body>
+    <header>
+        <h1>Travel Destinations</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="create.html" id="createLink">Add Destination</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div id="destinationContainer"></div>
+
+        <template id="destinationTemplate">
+            <div class="destination-card">
+                <h2 class="dest-title"></h2>
+                <p><strong>Country:</strong> <span class="dest-country"></span></p>
+                <p><strong>Location:</strong> <span class="dest-location"></span></p>
+                <p><strong>Dates:</strong> <span class="dest-dates"></span></p>
+                <p class="dest-description"></p>
+                <div class="card-actions">
+                    <a class="btn dest-edit">Edit</a>
+                    <button class="btn btn-danger dest-delete">Delete</button>
+                </div>
+            </div>
+        </template>
+    </main>
+</body>
+</html>

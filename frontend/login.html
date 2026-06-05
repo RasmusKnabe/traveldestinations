@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dist/auth.js" defer type="module"></script>
+</head>
+<body>
+    <header>
+        <h1>Travel Destinations</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Login</h2>
+        <form id="loginForm" class="auth-form">
+            <label>Username<input type="text" id="username"></label>
+            <label>Password<input type="password" id="password"></label>
+            <ul id="errors" class="errors"></ul>
+            <button type="submit" class="btn">Login</button>
+        </form>
+        <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+    </main>
+</body>
+</html>

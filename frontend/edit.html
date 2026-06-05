@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Destination</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dist/form.js" defer type="module"></script>
+</head>
+<body>
+    <header>
+        <h1>Travel Destinations</h1>
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 id="formTitle">Edit Destination</h2>
+        <form id="destinationForm">
+            <label>Title *<input type="text" id="title"></label>
+            <label>Date from *<input type="date" id="date_from"></label>
+            <label>Date to *<input type="date" id="date_to"></label>
+            <label>Country<input type="text" id="country"></label>
+            <label>Location<input type="text" id="location"></label>
+            <label>Description<textarea id="description"></textarea></label>
+            <ul id="errors" class="errors"></ul>
+            <div class="form-actions">
+                <button type="submit" class="btn">Save</button>
+                <a href="index.html" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
